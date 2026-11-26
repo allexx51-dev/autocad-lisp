@@ -1,0 +1,4 @@
+*.lsp text eol=crlf
+*_cp1251.lsp -text -diff
+*.bmp binary
+*.zip binary
